@@ -1,5 +1,5 @@
 import Navbar from "@/components/navbar";
-import HomePage from "@/components/ui/home";
+import HomePage from "@/components/home";
 
 export default function Home() {
     return (
